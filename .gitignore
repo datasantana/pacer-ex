@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# specifications file
+specifications.md
+
+# Environment variables file
+.env
